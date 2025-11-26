@@ -1,0 +1,1 @@
+From filebrowser/filebrowser:v2.49.0
